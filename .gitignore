@@ -1,0 +1,22 @@
+# Obsidian dynamic workspace & cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace*
+.obsidian/cache/
+.trash/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Secrets & credentials
+.env
+*.env
+*.env.*
+*.key
+*.pem
+id_rsa*
+*.secret
